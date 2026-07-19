@@ -17,7 +17,7 @@ const Register = () => {
 
     try {
       await axios.post(
-        '/api/user/register',
+        `${import.meta.env.VITE_API_URL}/api/user/register`,
         { email, username, password },
         { headers: { 'Content-Type': 'application/json' } }
       )

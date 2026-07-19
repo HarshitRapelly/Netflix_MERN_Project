@@ -13,7 +13,7 @@ const WishlistProvider = ({ children }) => {
   const jwtToken = Cookies.get('jwt_token');
 
   const api = axios.create({
-    baseURL: '/api',
+    baseURL: `${import.meta.env.VITE_API_URL}/api`,
     headers: {
       Authorization: `Bearer ${jwtToken}`,
     },

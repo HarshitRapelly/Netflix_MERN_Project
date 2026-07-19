@@ -21,7 +21,7 @@ const Search = () => {
             const jwtToken = Cookies.get('jwt_token');
 
             try{
-                const response = await axios(`/api/movies/search?q=${searchInput}`, {
+                const response = await axios(`${import.meta.env.VITE_API_URL}/api/movies/search?q=${searchInput}`, {
                     headers: {
                         Authorization: `Bearer ${jwtToken}`
                     }

@@ -64,7 +64,7 @@ const Home = () => {
 
 
         try{
-            const response = await axios.get('/api/movies/originals',{
+            const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/movies/originals`,{
                 headers: {
                     Authorization: `Bearer ${jwtToken}`
                 }
@@ -104,7 +104,7 @@ const Home = () => {
 
 
 try {
-      const response = await axios.get("/api/movies/trending", {
+      const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/movies/trending`, {
         headers: {
           Authorization: `Bearer ${jwtToken}`
         }

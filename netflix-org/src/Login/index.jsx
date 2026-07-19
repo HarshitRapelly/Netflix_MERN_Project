@@ -19,7 +19,7 @@ const Login = () => {
 
     try {
       const response = await axios.post(
-        '/api/user/login',
+        `${import.meta.env.VITE_API_URL}/api/user/login`,
         { email, password },
         { headers: { 'Content-Type': 'application/json' } }
       )

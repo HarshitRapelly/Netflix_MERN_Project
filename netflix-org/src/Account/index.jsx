@@ -35,7 +35,7 @@ const Account = () => {
         }
 
         try {
-            await axios.delete("/api/user/delete", {
+            await axios.delete(`${import.meta.env.VITE_API_URL}/api/user/delete`, {
                 headers: { Authorization: `Bearer ${token}` }
             });
             alert("Account deleted successfully.");
@@ -53,7 +53,7 @@ const Account = () => {
             return;
         }
 
-        axios.get("/api/user/me", {
+        axios.get(`${import.meta.env.VITE_API_URL}/api/user/me`, {
             headers: {
                 Authorization: `Bearer ${token}`
             }

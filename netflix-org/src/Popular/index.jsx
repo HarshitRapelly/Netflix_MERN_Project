@@ -16,7 +16,7 @@ const Popular = () => {
             const jwtToken= Cookies.get("jwt_token");
 
             try{
-                const response= await axios.get('/api/movies/popular',{
+                const response= await axios.get(`${import.meta.env.VITE_API_URL}/api/movies/popular`,{
                     headers:{
                         Authorization: `Bearer ${jwtToken}`,
                     },

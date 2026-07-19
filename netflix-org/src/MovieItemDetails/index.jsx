@@ -39,7 +39,7 @@ const MovieItemDetails = () => {
     try {
       const jwtToken = Cookies.get("jwt_token");
 
-      const response = await axios.get(`/api/movies/movieitemdetails/${id}`, {
+      const response = await axios.get(`${import.meta.env.VITE_API_URL}/api/movies/movieitemdetails/${id}`, {
         headers: {
           Authorization: `Bearer ${jwtToken}`,
         },
